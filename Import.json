@@ -1,0 +1,9 @@
+{
+    "spec": 1,
+    "name": "Quattrocento",
+    "previewText": "Classic, elegant, sober and strong, the Quattrocento typeface has wide and open letterforms.",
+    "main": {
+	"Quattrocento-Regular" : "https://github.com/creepy-pasta101/Quattrocento-Revenge-Font/raw/refs/heads/main/Quattrocento-Regular.ttf?raw=1",
+	"Quattrocento-Bold" : "https://github.com/creepy-pasta101/Quattrocento-Revenge-Font/raw/refs/heads/main/Quattrocento-Bold.ttf?raw=1"
+    }
+}
